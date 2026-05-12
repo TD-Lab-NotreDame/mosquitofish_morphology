@@ -1,0 +1,133 @@
+Location,Site Name,State,"City, State",Latitude,Longitude,Source,Waterbody type
+IN1,Williams Lake,IN ,"Albion, IN",41.332666,-85.462968,Vibes ,Lake
+IN2,Fishing Lake,IN ,"Logansport, IN",40.75407169,-86.46325352,iNaturalist,Lake
+IN3,Aquagarden,IN ,"Anderson, IN",40.1318776,-85.6686267,Vibes ,Lake
+IN4,Fall Creek,IN ,"Pendelton, IN",40.00628189,-85.74361177,iNaturalist,Stream
+IN5,Westwood Park Reservoir,IN ,"New Castle, IN",39.89908674,-85.43141643,iNaturalist,Lake
+IN6,Fall Creek/Geist Reservoir,IN ,"Fishers, IN",39.9475181,-85.8920165,Vibes ,Stream
+IN7,Starkey Branch/Crazy Creek,IN ,"Zionsville, IN",39.94623985,-86.26024668,iNaturalist,Stream
+IN8,Central Canal/Holcomb Pond,IN ,"Indianapolis, IN",39.84251426,-86.17168631,iNaturalist,Lake
+IN9,White River,IN ,"Spencer, IN",39.28076,-86.76217,you cant sample state parks,River
+IN10,Buffalo Trace Park,IN ,"Palmyra, IN",38.4095788,-86.1032683,RAN OVER THE CURB,Lake
+KY1,Iroquis Park,KY,"Louisville, KY",38.15645639,-85.77895448,,Lake
+KY2,Lexington Reservoir #4,KY,"Lexington, KY",37.98008037,-84.45152565,HELP,Lake
+KY3,Salt River,KY,"Harrodsburg, KY",37.756244,-84.8723878,Man watering  his calves,River
+KY4,Fagan Branch Reservoir,KY,"Lebanon, KY",37.5208319,-85.2371357,,Lake
+KY5,Campbellsville City Lake,KY,"Campbellsville, KY",37.3585306,-85.3417231,I got stung by a bee,Lake
+KY6,Dog Creek Pond,KY,"Wax, KY",37.3202452,-86.1309658,Ayo new pen alert,Stream
+KY7,Shanty Hollow Lake,KY,"Anna, KY",37.145062,-86.3837207,"""I will kick you in your nuts""",Lake
+KY8,Barren River,KY,"Bowling Green, KY",37.0163036,-86.4447973,POOP RIVER,River
+KY9,Basil Griffin Park,KY,"Bowling Green, KY",36.918471,-86.441384,dairy barn,Lake
+KY10,Drakes Creek,KY,"Franklin, KY",36.7199705,-86.5459507,updated spot,Stream
+TN1,Cumberland River,TN,"Celina,TN",36.55394994,-85.51353123,DNR,River
+TN2,East Camp Creek,TN,"Gallatin, TN",36.36540847,-86.47811867,,Stream
+TN3,Mill Creek,TN,"Franklin, TN",36.01718708,-86.89951477,,Stream
+TN4,Harpeth River,TN,"Antioch, TN",36.06598094,-86.68223444,,River
+TN5,McCutcheon Creek,TN,"Spring Hill, TN",35.75908046,-86.92311736,,Stream
+TN6,Duck River,TN,"Williamsport, TN",35.72014083,-87.26562798,,River
+TN7,Laurel Hill Lake,TN,"Lawrenceburg, TN",35.33755091,-87.54948903,,Lake
+AL1,Swan Creek,AL,"Athens, AL",34.8018367,-86.9492156,,Stream
+AL2,Indian Creek,AL,"Huntsville, AL",34.70910148,-86.70089113,,Stream
+AL3,Aldrige Creek,AL,"Huntsville, AL",34.67215249,-86.55071381,,Stream
+AL4,Cypress Creek,AL,"Florence, AL",34.80429336,-87.69429808,,Stream
+MS1,Elvis Presley Lake,MS,"Tupelo, MS",34.3032208,-88.6499989,,Lake
+MS2,Puskus Lake,MS,"Oxford, MS",34.4363632,-89.3529744,,Lake
+MS3,Tillatoba Lake,MS,"Tillatoba, MS",33.97657164,-89.82395006,,Lake
+MS4,Wolf Lake,MS,"Yazoo City, MS",32.8957644,-90.544249,?,Lake
+MS5,Hanging Moss Creek,MS,"Jackson, MS",32.36499672,-90.14605887,iNaturalist,Stream
+MS6,Simpson Legion State Fishing Lake,MS,"Magee, MS",31.9151394,-89.7913593,?,Lake
+MS7,Dry Creek Lake,MS,"MT Olive, MS",31.7492328,-89.7302006,?,Lake
+MS8,Robertson Park Lake,MS,"Collins, MS",31.63118,-89.55105,?,Lake
+MS9,Flint Creek Reservoir,MS,"Wiggins, MS",30.8685522,-89.129654,Hampton Inn <3,Lake
+MS10,Jourdan River,MS,"Kiln, MS",30.398889,-89.4350587,Cool grasshopper,River
+LA1,Fairfield Ditch,LA,"LaPlace, LA",30.1025194,-90.5029652,easy money,Stream
+LA2,Blind River,LA,"Gramercy, LA",30.1010358,-90.7355217,,River
+LA3,Bayou Conway,LA,"Sorrento, LA",30.14873246,-90.80776547,,Stream
+LA4,"Fountain, Bayou",LA,"Baton Rouge, LA",30.3473342,-91.0782168,,Stream
+LA5,Bayou Vermillion,LA,"Lafayette, LA",30.2097348,-92.0014895,ALLIGATOR,Stream
+LA6,Prien Lake,LA,"Lake Charles, LA",30.187913,-93.2704036,,Lake
+TX1,Chuy's,TX,"Humble, TX",30.02030333,-95.25984572,,Lake
+TX2,Ganado,TX,"Ganado, TX",29.02578213,-96.54911292,,Lake
+TX3,Nueces River,TX,"Corpus Christi, TX",27.87867869,-97.62603442,,River
+TX4,Painted Bridge,TX,"Texarkana, TX",33.54883736,-94.11936121,,Stream
+TX5,Lake Corpus Christi,TX,"Corpus Christi, TX",28.08263228,-97.89338869,,Lake
+TX6,Live Oak Park,TX,"Ingleside, TX",27.85456683,-97.21207722,,Lake
+TX7,Jefferson,TX,"Jefferson, TX",32.755825,-94.3425671,,River
+LA7,Barnes Creek,LA,"Longville, LA",30.60836195,-93.19811042,,Stream
+LA8,Lake Buhlow,LA,"Pineville, LA",31.333593,-92.4434356,Baton rouge,Lake
+LA9,Washington St. River,LA,"Natchitoches, LA",31.7740739,-93.0843849,,River
+LA10,Cross Lake/Bickham Bayou,LA,"Shreveport, LA",32.440438,-93.843514,Oops,Stream
+AR1,Lake Columbia,AR,"Waldo, AR",33.315962,-93.3528853,Gorgina,Lake
+AR2,White Oak Lake,AR,"Bluff City, AR",33.6675434,-93.085159,Honker,Lake
+AR3,Gulpha Creek,AR,"Hot Springs, AR",34.51516575,-93.03034245,,Stream
+AR4,Alum Fork Saline River,AR,"Benton, AR",34.5842827,-92.6939866,,River
+AR5,Drainage,AR,"Fort Smith, AR",35.39611142,-94.37410407,,Stream
+AR6,Sager Creek,AR,"Siloam Springs, AR",36.191528,-94.5274456,,Stream
+AR7,Lake Keith,AR,"Cave Springs, AR",36.26133425,-94.22933791,,Lake
+AR8,Otter Creek,AR,"Little Rock, AR",34.6517905,-92.4367397,,Stream
+AR9,Beaver Lake ,AR,"Conway, AR",35.1357416,-92.4577437,,Lake
+AR10,Tucker Creek,AR,"Conway, AR",35.0857715,-92.4692668,,Stream
+AR11,Departee Creek,AR,"Bradford, AR",35.4170614,-91.4338821,,Stream
+AR12,St. Francis River (AR-MO State Line),AR,"Bard, AR",36.0449607,-90.3439923,,River
+OK1,McCurtain Park Lake,OK,"McCurtain, OK",35.15128806,-94.98101045,,Lake
+OK2,Coweta Creek,OK,"Coweta, OK",35.9600452,-95.6628503,,Stream
+OK3,Lafortune Park Pond,OK,"Tulsa, OK",36.0881888,-95.92143285,,Lake
+OK4,Arkansas River,OK,"Tulsa, OK",36.11724392,-95.98536849,,River
+OK5,Flint Creek,OK,"Flint Creek, OK",36.21563092,-94.76783014,,Stream
+IL1,Des Plaines River,IL,"Burr Ridge, IL",41.7099365,-87.9318898,,River
+IL2,Silver Lake,IL,"Warrenville, IL",41.8285768,-88.1753509,,Lake
+IL3,Sandy Creek,IL,"Henry, IL",41.098152,-89.339775,,Stream
+IL4,Evergreen Lake,IL,"Hudson, IL",40.6347988,-89.0222168,,River
+IL5,Silver Creek,IL,"Mascoutah, IL",38.4944439,-89.8242188,,Stream
+IL6,Kaskaskia River,IL,"Brewerville, IL",37.98101,-89.9450684,,River
+IL7,Sam Dale Lake,IL,"Wayne, IL",38.5438692,-88.5910034,,Lake
+IL8,Embarras River,IL,"Charleston, IL",39.4597532,-88.1402186,,River
+WA1,,,,46.3106662,-122.7772815,,Lake
+WA2,,,,46.0459329,-122.8533955,,Lake
+WA3,,,,45.6645091,-122.7173837,,Lake
+OR1,,,,45.6122011,-122.7146227,,Lake
+OR2,,,,45.5746889,-122.6128768,,Lake
+OR3,,,,45.4564309,-122.7926163,,Creek
+OR4,,,,45.5117585,-122.811086,,Lake
+OR5,,,,45.5566866,-122.8726421,,Lake
+OR6,,,,45.1127198,-122.9351238,,Lake
+OR7,,,,44.8888639,-123.1328271,,River
+OR8,,,,44.6414444,-123.06805,,Lake
+OR9,,,,44.5489964,-123.2987478,,Lake
+OR10,,,,44.3895805,-123.2989306,,Creek
+OR11,,,,44.0778828,-123.1066316,,Lake
+OR12,,,,43.9217931,-123.0084041,,Lake
+OR13,,,,43.5305434,-124.2167895,,Lake
+OR14,,,,43.3917177,-123.3621335,,Lake
+OR15,,,,43.2279431,-123.3708785,,Lake
+CA1,,,,39.7450135,-121.9658955,,Creek
+CA2,,,,39.5073661,-121.4200405,,Lake
+CA3,,,,38.8460349,-121.2586349,,Lake
+CA4,,,,38.6851939,-120.9971621,,Lake
+CA5,,,,38.6490109,-121.1896105,,Lake
+CA6,,,,38.5829838,-121.3350201,,Lake
+CA7,,,,38.7099205,-122.0457452,,Creek
+CA8,,,,38.4931725,-122.3505387,,Lake
+CA9,,,,38.4539292,-122.6657981,,Lake
+CA10,,,,38.4832468,-122.7157627,,Lake
+CA11,,,,38.5039897,-122.9307213,,River
+CA12,,,,38.4081906,-122.818152,,Lake
+CA13,,,,37.9797549,-122.3645549,,Creek
+CA14,,,,38.0085557,-122.2682515,,Creek
+CA15,,,,37.9578737,-121.9812065,,Lake
+CA16,,,,37.4429733,-122.1156516,,Lake
+CA17,,,,37.3639858,-122.1768666,,Lake
+CA18,,,,37.2680129,-121.9494954,,Creek
+CA19,,,,37.3362864,-121.8048717,,Lake
+CA20,,,,36.9554575,-122.06033,,Lake
+CA21,,,,36.911552,-121.80434,,Creek
+CA22,,,,36.6034718,-121.8566608,,Lake
+CA23,,,,36.8582431,-119.8119321,,River
+CA24,,,,35.2644475,-120.685414,,Lake
+CA25,,,,34.4321705,-118.5563938,,Lake
+CA26,,,,34.1775839,-118.4732339,,Lake
+CA27,,,,33.9061442,-117.8857423,,Creek
+CA28,,,,33.9374131,-118.1003026,,Lake
+CA29,,,,33.782344,-118.2935698,,Lake
+CA30,,,,33.7330468,-118.3107091,,Lake
+CA31,,,,33.8149095,-118.0859095,,Lake
